@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>qa battle contact sheet (dev tool)</title>
+    <link rel="icon" href="data:," />
+    <style>
+      html, body { margin: 0; background: #0b0d10; color: #c9d1d9; font: 12px ui-monospace, Consolas, monospace; }
+      .row { display: grid; grid-template-columns: 150px repeat(5, 1fr); gap: 4px; padding: 4px; align-items: center; }
+      .row img { width: 100%; display: block; border: 1px solid #232831; }
+      .cap { padding: 4px; line-height: 1.4; }
+      .cap b { color: #7ee787; }
+      .head { color: #6e7781; text-align: center; padding-top: 6px; }
+    </style>
+  </head>
+  <body>
+    <div class="row"><span></span><span class="head">anticipation</span><span class="head">strike</span><span class="head">impact</span><span class="head">defeat</span><span class="head">camera back</span></div>
+    <div id="rows"></div>
+    <script>
+      const rows = [
+        ['pawn', 'sword chop', 'fall flat (pawn)'],
+        ['knight', 'lance charge', 'fall flat (pawn)'],
+        ['bishop', 'staff sweep', 'rear and topple (knight)'],
+        ['rook', 'hammer slam', 'kneel and slump (bishop)'],
+        ['queen', 'spinning staff thrust', 'crumble (rook)'],
+        ['king', 'greatsword blow', 'twirl and fall (queen)'],
+      ]
+      const phases = ['anticipation', 'strike', 'impact', 'defeat', 'camera-out']
+      document.getElementById('rows').innerHTML = rows.map(([t, a, d]) =>
+        `<div class="row"><div class="cap"><b>${t}</b><br>${a}<br>victim: ${d}</div>${phases.map((p) => `<img src="/qa/screenshots/battle-${t}-${p}.png">`).join('')}</div>`).join('')
+    </script>
+  </body>
+</html>

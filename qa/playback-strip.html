@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>qa playback filmstrip (dev tool)</title>
+    <link rel="icon" href="data:," />
+    <style>
+      html, body { margin: 0; background: #0b0d10; color: #c9d1d9; font: 12px ui-monospace, Consolas, monospace; }
+      h1 { margin: 0; padding: 8px 10px; font-size: 14px; color: #7ee787; font-weight: 700; }
+      #grid { display: grid; gap: 4px; padding: 4px; }
+      figure { margin: 0; position: relative; }
+      img { width: 100%; display: block; border: 1px solid #232831; }
+      figcaption { position: absolute; left: 4px; top: 4px; padding: 1px 5px; background: rgba(11, 13, 16, 0.85); color: #c9d1d9; font-size: 11px; }
+      figcaption b { color: #7ee787; }
+    </style>
+  </head>
+  <body>
+    <h1 id="title"></h1>
+    <div id="grid"></div>
+    <script>
+      // frames: [{file, t, phase}], columns: number
+      window.renderStrip = (title, frames, columns) => {
+        document.getElementById('title').textContent = title
+        const grid = document.getElementById('grid')
+        grid.style.gridTemplateColumns = `repeat(${columns}, 1fr)`
+        grid.innerHTML = frames.map((f) => `<figure><img src="${f.file}"><figcaption><b>${f.t.toFixed(2)}s</b> ${f.phase}</figcaption></figure>`).join('')
+      }
+    </script>
+  </body>
+</html>

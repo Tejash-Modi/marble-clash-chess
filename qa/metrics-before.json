@@ -1,0 +1,24 @@
+{
+ "label": "before",
+ "select_e2": {
+  "changed": 1881,
+  "green": 253,
+  "red": 0,
+  "gold": 400,
+  "white": 0
+ },
+ "capture_and_move": {
+  "changed": 3640,
+  "green": 0,
+  "red": 266,
+  "gold": 480,
+  "white": 0
+ },
+ "check_only": {
+  "changed": 813,
+  "green": 0,
+  "red": 60,
+  "gold": 0,
+  "white": 0
+ }
+}

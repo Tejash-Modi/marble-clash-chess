@@ -1,0 +1,24 @@
+{
+ "label": "after",
+ "select_e2": {
+  "changed": 3347,
+  "green": 155,
+  "red": 0,
+  "gold": 580,
+  "white": 0
+ },
+ "capture_and_move": {
+  "changed": 7593,
+  "green": 128,
+  "red": 363,
+  "gold": 709,
+  "white": 0
+ },
+ "check_only": {
+  "changed": 1671,
+  "green": 0,
+  "red": 80,
+  "gold": 0,
+  "white": 0
+ }
+}
