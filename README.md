@@ -2,6 +2,14 @@
 
 A 3D browser chess game where every piece is a small character, and every capture is a staged fight. It is rendered in real-time 3D (Three.js / WebGL) on a luxury black-marble and ivory-marble board inside a castle hall, with a website and lobby in front of it, a single-player mode against Stockfish, and two presentations of the same game: **Classic** and **Premium**.
 
+**[▶ Play online](https://tejash-modi.github.io/marble-clash-chess/)**. No install needed; it runs in any modern browser with WebGL.
+
+![The board in the royal chamber](public/site/hero.jpg)
+
+| Battle captures | Premium mode |
+| --- | --- |
+| ![A capture staged as a fight](public/site/battle.jpg) | ![The Premium royal board](public/site/premium.jpg) |
+
 ## Status
 
 | Area | State |
